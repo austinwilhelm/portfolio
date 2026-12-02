@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Designing a drill-down experience for sales leads | Austin Wilhelm | User Experience Designer</title>
+    <title>Designing a drill-down experience for sales | Austin Wilhelm | User Experience Designer</title>
     <meta name="description" content="Innovating the digital realm, one frame at a time." />
 
     
-    <meta property="og:title" content="Designing a drill-down experience for sales leads">
+    <meta property="og:title" content="Designing a drill-down experience for sales">
     <meta property="og:description" content="Ecolab">
     <meta property="og:image" content="https://austinwilhelm.com/images/og-image.png">
     <meta property="og:url" content="https://austinwilhelm.com/priv/ecolab/">
@@ -347,7 +347,7 @@
 
 <div class="post-container">
   <div class="post-header">
-    <h1 class="post-title">Designing a drill-down experience for sales leads</h1>
+    <h1 class="post-title">Designing a drill-down experience for sales</h1>
     
 
   </div>
@@ -375,72 +375,64 @@
 <p> </p>
 <h3 id="high-level-overview">High-level Overview</h3>
 <h4 id="context">Context</h4>
-<p>Mindful Care is an Urgent Mental Health start-up focusing primarily on same-day and next-day care for their patients&rsquo; urgent concerns. Similar to an urgent care facility, the patients coming in are expecting to see someone in a timely manner. Mindful Care, striving for tech-enabled efficiency, is challenged by a <strong>manual patient scheduling process</strong>.</p>
+<p>Ecolab is a global leader in water, hygiene, and infection prevention solutions. The internal financial impact tool I worked on helps sales leads understand the business, operational, and environmental outcomes (BOE) delivered to their various customers.</p>
 <p><img src="/images/mindful-care/pre-ss.png" alt="Appointment request sent screen"></p>
 <p> </p>
 <h4 id="problem">Problem</h4>
-<h5 id="patient-perspective">Patient Perspective</h5>
-<p>In order to get an appointment, patients must fill out all of the critical information in order to be scheduled. All the while, they may be in a state of distress and having to fill out information without ever receiving a <strong>same-day guarantee of the day and time of an appointment</strong>. Currently, once a patient has filled out enough information, a request is sent to our scheduling team.</p>
-<h5 id="scheduler-perspective">Scheduler Perspective</h5>
-<p>Once the patient’s information is passed along, it is a very <strong>manual, tedious, and time-consuming</strong> effort for schedulers to follow through. The scheduling team can only handle so much, and often unknowingly schedules appointments during inconvenient times. Combined, this reduces the chances of appointments being scheduled, and often results in <strong>high cancellation rates</strong> regardless.</p>
-<p>The inefficiency of both the intake workflow for patients, and the process for our scheduling team has a high impact on our core mission of serving mental health patients in a timely manner.</p>
+<p>The widget had a lot of detail to show. Show too much upfront and sales leads get overwhelmed during conversation. Show too little and they can&rsquo;t find what they need. On top of that, I was fairly new, learning the domain, the tool, and the stakeholders while designing. I was assigned the project in my second week or so.</p>
 <p><img src="/images/mindful-care/high-level-userflow.svg" alt="High level user workflows, both patient and scheduler"></p>
 <p> </p>
 <p><img src="/images/mindful-care/goals-and-success-metrics.svg" alt="Goal and Success Metrics"></p>
 <p> </p>
 <h4 id="final-product">Final Product</h4>
-<p>The improved scheduling process allows patients to find a provider match, find an open day and time, and reserve a time before continuing through to receive care. This result gives patients more control, streamlining scheduling, and decreased the amount of no-show appointments.</p>
+<p>The final drill-down experience gives sales leads the key outcomes up front and reveals more detail as they need it, anchored in research and built into the tool. A progressive disclosure that allows the drill-down when and where it&rsquo;s needed without underinforming or overwhelming.</p>
 <p><img src="/images/mindful-care/post-ss.png" alt="Mindful Care appointment reserved screen">
  </p>
 <hr>
 <p> </p>
 <h3 id="full-design-process">Full Design Process</h3>
 <h4 id="research">Research</h4>
-<p>To better understand our patients pain points, I led <strong>8 interviews</strong> and synthesized qualitative survey feedback I&rsquo;d been collecting over the course of 2 years.</p>
+<p>I sat in on 7 user sessions alongside the researcher, uncovering gaps as they came up and iterating on designs between and during sessions. I also sought information from a senior designer to get the lay of the land and make sure I was making as best-informed design decisions as I could.</p>
 <p><img src="/images/mindful-care/insights.svg" alt="Mindful Care Research Insights">
  </p>
 <p><img src="/images/mindful-care/userflow-b4.svg" alt="Mindful Care Patient Sign up Process - Before">
  </p>
 <h4 id="impact">Impact</h4>
-<p>Mindful Care schedulers averaged <strong>73 new appointments daily</strong>, spending about 12 hours scheduling patients and coordinating times. Equating to roughly <strong>$5,000 per month in timecost</strong>, optimizing scheduling would allow them to focus on more critical cases and improve patient experiences.</p>
-<blockquote>
-<p>“It was over a week before anyone responded to my initial application, less than ideal. I would have appreciated scheduling a time so I knew I had an appointment&quot;<br>
-<em>-Patient, Mindful Care</em></p>
-</blockquote>
+<p>Sales leads are juggling a lot of information about their customers. The faster they can see what matters, the more confident they are in real-time conversations with their customers.</p>
 <blockquote>
 <p>“We spend the majority of our days doing outreach and scheduling patients. To have that lessened by even a fraction would help us out tremendously as a department.&quot;<br>
 <em>-Patient Experience Team Scheduler, Mindful Care</em></p>
 </blockquote>
 <p> </p>
 <h4 id="opportunity">Opportunity</h4>
-<p>Providing a way to schedule more efficiently, or give the ability for a patient to schedule their own preliminary appointment would help create a better experience for them and optimize the efforts of the scheduling team.</p>
+<p>A clearer, layered way to see outcomes would help sales leads find answers on their own, and give the team a reusable pattern for similar data across tools.</p>
 <p> </p>
 <h4 id="prioritization">Prioritization</h4>
-<p>In working with the Product, Engineering, and Patient Experience Team, we discussed the current provider matching workflow alongside the user experience. The decision boiled down to prioritizing something we called <strong>self-scheduling</strong>.
-<img src="/images/mindful-care/pri.png" alt="Prioritization Workshop Session Sticky Notes"></p>
+<p>I worked with the researcher, the senior designer, and the product team to decide what to focus on. Research drove the decisions about what mattered most to users. I shared the designs with 15+ stakeholders, collected their notes, and tied each design decision back to the research feedback we collected.</p>
+<p><img src="/images/mindful-care/pri.png" alt="Prioritization Workshop Session Sticky Notes"></p>
 <p> </p>
-<h4 id="design-decision-1-creating-an-entry-point">Design Decision #1: Creating an entry point</h4>
-<p>Patients signing up needed a convenient way to select a time during the registration process. After our intake workflow, where we capture critical information for both care and business practice, my team found an ideal spot to place this.
+<h4 id="design-decision-1-what-users-can-dive-into">Design Decision #1: What users can dive into</h4>
+<p>Research changed which areas of the data users could drill into. We focused on the areas sales leads actually asked about.
 <img src="/images/mindful-care/userflow-transform.png" alt="Added entry point screen into onboarding workflow, leading to self scheduling">
  </p>
-<h4 id="design-decision-2-displaying-providers">Design Decision #2: Displaying Providers</h4>
-<p>In order to give patients the option to choose a provider for their sessions, we had to display any and all applicable providers. With some backend logic, we were able to filter for <strong>State</strong>, <strong>Insurance</strong>, <strong>Service</strong> and any additional preferences the patient added in.
+<h4 id="design-decision-2-detail-uprfront-and-progressive-disclosure">Design Decision #2: Detail uprfront and progressive disclosure</h4>
+<p>Sessions showed how much detail users needed on first view. I kept the top level light and used progressive disclosure for the deeper detail.
 <img src="/images/mindful-care/displaying-providers.png" alt="Lo-Fi to Hi-Fi screens for Displaying providers">
  </p>
-<h4 id="design-decision-3-displaying-provider-information">Design Decision #3: Displaying Provider Information</h4>
-<p>In order to know if a provider would match their preferences, a patient would be able to learn more about them on their profile page, as well as select an available time and date from a scheduling component
+<h4 id="design-decision-3-one-proportional-value-bar">Design Decision #3: One proportional value bar</h4>
+<p>The business had a different idea for how the values should be displayed. User feedback pointed to a single proportional bar. I used the feedback and the designs to build buy-in, and we went with what users found helpful.
 <img src="/images/mindful-care/displaying-times.png" alt="Lo-Fi to Hi-Fi screens for displaying availability and provider information"></p>
 <p> </p>
 <hr>
 <p> </p>
-<h4 id="final-prototype">Final Prototype</h4>
-<p>After many versions of screens, user testing, bug fixes and more &ndash; the team finally was able to create our first version of self-scheduling that was successfully launched to the patient audience. Similar to the animation below, new patients were able to select a provider and book an appointment upon launch.
+<h4 id="final-designs">Final Designs</h4>
+<p>After rounds of feedback, the final widget [describe in a sentence]. I also prototyped ideas quickly with Figma Make to get concepts in front of stakeholders sooner.
 <img src="/images/mindful-care/self-scheduling.gif" alt="Self-scheduling workflow GIF"></p>
 <p> </p>
 <hr>
 <p> </p>
 <h4 id="design-handoff">Design Handoff</h4>
-<p>Since we worked primarily out of Jira, I created feature-specific Figma file sections for each task within a file. I often added sticky notes to provide behavior and state details. Close collaboration was needed to deliver this flagship feature within a 5-month timeframe.</p>
+<p>I annotated and walked through the Figma design both with our product team and engineering team members to make sure there was consistent understanding about how this widget was to operate and which things were paramount to a users interactions with it. I added notes for behavior and states so engineers had what they needed, but maintained communication with team throughout.</p>
 <p><img src="/images/mindful-care/handoff.png" alt="Smaller handoff image, one section with notes for my devs">
 <img src="/images/mindful-care/handoff-2.png" alt="Large handoff image, all of the different pages in full"></p>
 <p> </p>
@@ -448,8 +440,8 @@
 <p><img src="/images/mindful-care/outcomes.svg" alt="Three outcomes from the Self-Scheduling Feature build"></p>
 <p> </p>
 <h4 id="takeaways">Takeaways</h4>
-<p>I enjoyed many of my projects with Mindful Care, but none of them felt like they had as much as impact as this one. Not only did we deliver something that patients wanted, but it helped out our scheduling team efficiency and saved us hours of manual work. Through lots of cross-functional discussions, bug-squashing sessions, user-feedback sessions and more - we found a way to get this to our patients.</p>
-<p>This project taught me that you <strong>can&rsquo;t let perfection be the enemy of good</strong>. Make something that works, ship it, and learn from there.</p>
+<p>This was one of my first projects with Ecolab, and truly right out of the gate. It taught me how fast I could have an impact, and just how important user research can be when it is prioritized. Staying close to users, and asking a lot of questions early and often was crucial. When opinions seemed to differ, user feedback helped us with user-centric direction.</p>
+<p>All in all, I let the research lead, and arrived curious from day one.</p>
 
   </div>
   
